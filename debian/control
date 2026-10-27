@@ -1,7 +1,7 @@
 Source: gpu-screen-recorder
 Section: video
 Priority: optional
-Maintainer: Dario Griffo <dariogriffo@gmail.com>
+Maintainer: Fengnan Gao <gao.fengnan@gmail.com>
 Build-Depends:
  debhelper-compat (= 13),
  meson,

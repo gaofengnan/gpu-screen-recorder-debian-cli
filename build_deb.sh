@@ -46,7 +46,7 @@ ${PACKAGE_NAME} (${FULL_VERSION}) ${DIST}; urgency=medium
 
   * New upstream release ${VERSION}.
 
- -- Dario Griffo <dariogriffo@gmail.com>  $(date -R)
+ -- Fengnan Gao <gao.fengnan@gmail.com>  $(date -R)
 CHANGELOG
 
 IMAGE="${PACKAGE_NAME}-build-${DIST}"

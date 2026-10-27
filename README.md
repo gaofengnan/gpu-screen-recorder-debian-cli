@@ -1,11 +1,11 @@
-![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/dariogriffo/gpu-screen-recorder-debian-cli/total)
-![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/dariogriffo/gpu-screen-recorder-debian-cli/latest/total)
-![GitHub Release](https://img.shields.io/github/v/release/dariogriffo/gpu-screen-recorder-debian-cli)
-![GitHub Release Date](https://img.shields.io/github/release-date/dariogriffo/gpu-screen-recorder-debian-cli?display_date=published_at)
+![GitHub Downloads (all assets, all releases)](https://img.shields.io/github/downloads/gaofengnan/gpu-screen-recorder-debian-cli/total)
+![GitHub Downloads (all assets, latest release)](https://img.shields.io/github/downloads/gaofengnan/gpu-screen-recorder-debian-cli/latest/total)
+![GitHub Release](https://img.shields.io/github/v/release/gaofengnan/gpu-screen-recorder-debian-cli)
+![GitHub Release Date](https://img.shields.io/github/release-date/gaofengnan/gpu-screen-recorder-debian-cli?display_date=published_at)
 
 <h1>
    <p align="center">
-     <a href="https://www.debian.org/"><img src="https://github.com/dariogriffo/gpu-screen-recorder-debian-cli/blob/main/debian-logo.png" alt="Debian Logo" width="104"></a>
+     <a href="https://www.debian.org/"><img src="https://github.com/gaofengnan/gpu-screen-recorder-debian-cli/blob/main/debian-logo.png" alt="Debian Logo" width="104"></a>
      <br>GPU Screen Recorder for Debian
    </p>
 </h1>
@@ -15,9 +15,11 @@
 
 # GPU Screen Recorder for Debian
 
+> Fork of [dariogriffo/gpu-screen-recorder-debian-cli](https://github.com/dariogriffo/gpu-screen-recorder-debian-cli) (MIT); the original packaging is by Dario Griffo. Served at [deb.gaofn.xyz](https://deb.gaofn.xyz) for Debian 12 (bookworm) and 13 (trixie).
+
 This repository contains build scripts to produce the _unofficial_ Debian packages
 (.deb) for [GPU Screen Recorder](https://git.dec05eba.com/gpu-screen-recorder/about/)
-hosted at [deb.griffo.io](https://deb.griffo.io)
+hosted at [deb.gaofn.xyz](https://deb.gaofn.xyz)
 
 Currently supported Debian distros are:
 - Bookworm (v12)
@@ -66,8 +68,9 @@ all in this one.
 
 ```sh
 sudo install -d -m 0755 /etc/apt/keyrings
-curl -fsSL https://deb.griffo.io/EA0F721D231FDD3A0A17B9AC7808B4DD62C41256.asc | sudo gpg --dearmor --yes -o /etc/apt/keyrings/deb.griffo.io.gpg
-echo "deb [signed-by=/etc/apt/keyrings/deb.griffo.io.gpg] https://deb.griffo.io/apt $(lsb_release -sc 2>/dev/null) main" | sudo tee /etc/apt/sources.list.d/deb.griffo.io.list
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.gpg -o /etc/apt/keyrings/deb.gaofn.xyz.gpg
+sudo curl -fsSL https://deb.gaofn.xyz/deb.gaofn.xyz.sources -o /etc/apt/sources.list.d/deb.gaofn.xyz.sources
+# Debian 12 (bookworm): fetch deb.gaofn.xyz-bookworm.sources instead
 sudo apt update
 sudo apt install -y gpu-screen-recorder-cli
 ```
@@ -75,7 +78,7 @@ sudo apt install -y gpu-screen-recorder-cli
 ### Manual Installation
 
 1. Download the .deb package for your Debian version available on
-   the [Releases](https://github.com/dariogriffo/gpu-screen-recorder-debian-cli/releases) page.
+   the [Releases](https://github.com/gaofengnan/gpu-screen-recorder-debian-cli/releases) page.
 2. Install the downloaded .deb package.
 
 ```sh
